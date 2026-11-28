@@ -1,8 +1,0 @@
-{
-  "name": "Genzie AI",
-  "short_name": "Genzie AI",
-  "start_url": "./",
-  "display": "standalone",
-  "background_color": "#0e1119",
-  "theme_color": "#111522"
-}
