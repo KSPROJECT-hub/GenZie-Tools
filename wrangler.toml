@@ -1,0 +1,16 @@
+name = "asisten-ai-proxy"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+[vars]
+# Ganti dengan alamat GitHub Pages-mu (hanya origin, tanpa path atau garis miring di akhir)
+ALLOWED_ORIGIN = "https://USERNAME.github.io"
+
+# Opsional: ganti model bila perlu
+# MODEL_QUICK = "claude-haiku-5-5"
+# MODEL_DEFAULT = "claude-sonnet-5-5"
+# MODEL_COMPLEX = "claude-opus-5-5"
+# MAX_TOKENS = "4096"
+
+# API key JANGAN ditulis di sini. Simpan sebagai secret:
+#   npx wrangler secret put ANTHROPIC_API_KEY
